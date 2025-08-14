@@ -1,0 +1,32 @@
+# ===== Java =====
+# Игнорировать все скомпилированные class-файлы
+*.class
+
+# Игнорировать временные архивы jar/war/ear, кроме нашего готового jar
+*.jar
+!target/App-1.0.jar
+
+# ===== Maven =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== IDE =====
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# ===== ОС =====
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# Linux
+*~
+
+# ===== Логи =====
+*.log
